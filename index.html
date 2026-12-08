@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bestia · Portfolio de desarrollo de software</title>
+<meta name="description" content="Personal developer portfolio — desktop tools, video, OSINT, LLM inference and games by BestiaStudio.">
+<style>
+  :root{
+    --bg:#0b0f14; --card:#131a22; --line:#23303d; --fg:#e8eef5;
+    --muted:#9aa9b6; --accent:#5c46eb; --accent2:#22c8a0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}
+  a{color:var(--accent2);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header.hero{padding:70px 0 40px;border-bottom:1px solid var(--line);
+    background:linear-gradient(180deg,#11171f 0%,var(--bg) 100%);}
+  .badge{display:inline-block;padding:4px 12px;border:1px solid var(--line);
+    border-radius:999px;color:var(--muted);font-size:13px;letter-spacing:.4px;
+    text-transform:uppercase;margin-bottom:18px}
+  h1{font-size:46px;margin:0 0 8px;letter-spacing:-1px}
+  h1 .dot{color:var(--accent)}
+  .sub{color:var(--muted);font-size:19px;max-width:640px}
+  .cta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{padding:11px 20px;border-radius:9px;background:var(--accent);color:#fff;
+    font-weight:600;box-shadow:0 4px 14px rgba(92,70,235,.35)}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--fg);
+    box-shadow:none}
+  .btn:hover{text-decoration:none}
+  section{padding:54px 0;border-bottom:1px solid var(--line)}
+  h2{font-size:28px;margin:0 0 6px}
+  .lead{color:var(--muted);margin:0 0 30px;max-width:680px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;
+    padding:20px;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .card h3{margin:0 0 6px;font-size:18px}
+  .card p{margin:0 0 12px;font-size:14px;color:var(--muted)}
+  .tag{display:inline-block;font-size:11px;letter-spacing:.4px;text-transform:uppercase;
+    color:var(--accent);background:rgba(92,70,235,.12);border:1px solid rgba(92,70,235,.3);
+    padding:2px 8px;border-radius:6px;margin-bottom:10px}
+  .stack{color:#7f8f9d;font-size:12px;margin-top:10px;border-top:1px solid var(--line);
+    padding-top:10px}
+  ul.skills{display:flex;gap:10px;flex-wrap:wrap;padding:0;margin:0;list-style:none}
+  ul.skills li{background:var(--card);border:1px solid var(--line);border-radius:8px;
+    padding:8px 14px;font-size:14px;color:var(--fg)}
+  .contact{display:flex;gap:18px;flex-wrap:wrap}
+  .contact a{font-size:16px}
+  footer{padding:30px 0;color:#6f7e8a;font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Personal developer portfolio · bestia.is-a.dev</span>
+    <h1>Bestia<span class="dot">.</span>Studio</h1>
+    <p class="sub">
+      Desarrollador indie. Construyo herramientas de escritorio, edición de vídeo,
+      utilities de seguridad/OSINT y experimentos con modelos LLM. Esto es un
+      portfolio personal y no comercial de los proyectos en los que trabajo.
+    </p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/BestiaStudioDeveloper">Ver en GitHub</a>
+      <a class="btn ghost" href="#proyectos">Proyectos</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2 id="proyectos">Proyectos</h2>
+    <p class="lead">Extracto de los proyectos en los que he trabajado y trabajo actualmente. Todos son software propio o forks con trabajo propio.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Desktop · Vídeo</span>
+        <h3>ShortsMaker</h3>
+        <p>Editor de Shorts para redes sociales: corte de precisión con marcadores In/Out, doble visor sincronizado, subtítulos y renderizado asíncrono.</p>
+        <div class="stack">Python · PyQt6 · MoviePy</div>
+      </div>
+      <div class="card">
+        <span class="tag">Seguridad · Hogar</span>
+        <h3>MultiCam</h3>
+        <p>Visor y grabador de cámaras de seguridad para el hogar y la pequeña empresa.</p>
+        <div class="stack">Vídeo en tiempo real · almacenamiento local</div>
+      </div>
+      <div class="card">
+        <span class="tag">Media · Streaming</span>
+        <h3>OkiDoki Player</h3>
+        <p>Reproductor de música y videoclips en streaming, sin cuotas ni publicidad, para Android e iOS.</p>
+        <div class="stack">Mobile · streaming</div>
+      </div>
+      <div class="card">
+        <span class="tag">Windows · Monitoreo</span>
+        <h3>Centinela Pro</h3>
+        <p>Notificador de procesos de usuario activos en Windows con envío de capturas de pantalla a un canal de Telegram.</p>
+        <div class="stack">Windows · Telegram API</div>
+      </div>
+      <div class="card">
+        <span class="tag">Seguridad · OSINT</span>
+        <h3>OSINTEA</h3>
+        <p>Instalación y gestión centralizada y automatizada de herramientas OSINT.</p>
+        <div class="stack">Automatización · herramientas de inteligencia abierta</div>
+      </div>
+      <div class="card">
+        <span class="tag">Utilidad · OCR</span>
+        <h3>Tradok</h3>
+        <p>Conversor, traductor y maquetador de imágenes con texto a texto editable, listo para imprimir o editar.</p>
+        <div class="stack">OCR · traducción · maquetación</div>
+      </div>
+      <div class="card">
+        <span class="tag">Juegos · en desarrollo</span>
+        <h3>RTS</h3>
+        <p>Videojuego de estrategia en tiempo real para Windows y Android, próximamente disponible.</p>
+        <div class="stack">Game dev · cross-platform</div>
+      </div>
+      <div class="card">
+        <span class="tag">LLM · IA local</span>
+        <h3>LLamaGUI</h3>
+        <p>Panel de control para inferencia de modelos LLM con llama.cpp, con monitor de hardware integrado.</p>
+        <div class="stack">PySide6 · llama.cpp · GUI</div>
+        <p><a href="https://github.com/BestiaStudioDeveloper/LLamaGUI">ver repositorio</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">LLM · Infra</span>
+        <h3>strata-model-switcher</h3>
+        <p>Web UI sin dependencias para cambiar de motor LLM local con descubrimiento automático de modelos por carpeta.</p>
+        <div class="stack">HTML/JS · servidores locales GGUF</div>
+        <p><a href="https://github.com/BestiaStudioDeveloper/strata-model-switcher">ver repositorio</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Herramientas y stack</h2>
+    <ul class="skills">
+      <li>Python 3</li><li>PyQt6 / PySide6</li><li>C / C++</li><li>JavaScript / HTML / CSS</li>
+      <li>llama.cpp · GGUF</li><li>Linux · Windows</li><li>MoviePy · FFmpeg</li>
+      <li>Git · CI/CD</li><li>Redes y seguridad</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <p class="lead">Este es un sitio personal de desarrollo de software, sin fines comerciales.</p>
+    <div class="contact">
+      <a href="https://github.com/BestiaStudioDeveloper">GitHub · @BestiaStudioDeveloper</a>
+    </div>
+  </div>
+</section>
+
+<footer>© Bestia Studio · Portfolio personal. bestia.is-a.dev</footer>
+</body>
+</html>
